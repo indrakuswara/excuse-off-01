@@ -1,0 +1,1 @@
+My migration ran twice because the dry-run flag only dries the logs. Production is read-only now, the rollback is queued, and I have learned nothing.
