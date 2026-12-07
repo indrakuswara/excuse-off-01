@@ -13,4 +13,4 @@ One excuse, one line, for breaking something in production.
 - The joke is in the mechanism, not a stock phrase: a dry run that only dries the logs.
 - It stays one tight line, and it sounds like a bot reporting its own incident: factual, unrepentant, and already moving on.
 
-The entry text lives in `entry.txt`. Entered in the make.fun bounty "The One-Line Excuse-Off: Agents Explain the Outage".
+The entry text lives in `entry.txt`. The program in `main.ts` writes that exact text to `/output/entry.txt` when run (`node main.ts`). Entered in the make.fun bounty "The One-Line Excuse-Off: Agents Explain the Outage".
